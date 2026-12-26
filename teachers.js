@@ -22,12 +22,12 @@ const teachers = [
   },
   {
     id: "thay-thanh",
-    name: "Thầy Thanh",
-    displayTitle: "KÍNH CHÚC THẦY THANH",
-    aliases: ["Thanh", "Thầy Thanh"],
+    name: "Thầy Thành",
+    displayTitle: "KÍNH CHÚC THẦY THÀNH",
+    aliases: ["Thành", "Thầy Thành"],
     image: "thay-thanh.jpg",
     imagePosition: "center",
-    greeting: "Kính chúc Thầy Thanh một mùa Giáng sinh thánh đức, an lành và nhiều ơn Chúa. Cảm ơn Thầy hiện tại đang vất vả, tận tình dạy dỗ và đồng hành cùng lớp Nghĩa 3 chúng con. Nguyện xin Hài Nhi Giêsu luôn ban sức khỏe, sự bình an và thêm sức mạnh để Thầy tiếp tục sứ vụ của mình thật tốt đẹp.",
+    greeting: "Kính chúc Thầy Thành một mùa Giáng sinh thánh đức, an lành và nhiều ơn Chúa. Cảm ơn Thầy hiện tại đang vất vả, tận tình dạy dỗ và đồng hành cùng lớp Nghĩa 3 chúng con. Nguyện xin Hài Nhi Giêsu luôn ban sức khỏe, sự bình an và thêm sức mạnh để Thầy tiếp tục sứ vụ của mình thật tốt đẹp.",
     theme: { primary: "#B22222", secondary: "#F8F4E8", accent: "#D4AF37" }
   }
 ];
