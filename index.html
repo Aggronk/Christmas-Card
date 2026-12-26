@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10291f">
+  <meta name="description" content="Thiệp Giáng Sinh tri ân quý Thầy từ tập thể lớp Nghĩa 3.">
+  <title>Merry Christmas – Nghĩa 3</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Be+Vietnam+Pro:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div id="snow" class="snow-layer" aria-hidden="true"></div>
+  <div id="sparkles" class="sparkle-layer" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Nghĩa 3 – Trang chủ">
+      <span class="brand-mark">✦</span><span>NGHĨA 3 <small>CHRISTMAS GREETINGS</small></span>
+    </a>
+    <div class="topbar-actions">
+      <button id="musicToggle" class="icon-button" type="button" aria-label="Bật hoặc tắt nhạc" title="Nhạc Giáng Sinh">♫ <span id="musicLabel">Nhạc</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section id="homeView" class="view home-view">
+      <div class="hero-grid">
+        <div class="tree-scene" aria-hidden="true">
+          <div class="tree-glow"></div><div class="tree-star">★</div>
+          <div class="tree tree-a"></div><div class="tree tree-b"></div><div class="tree tree-c"></div>
+          <div class="tree-trunk"></div>
+          <i class="ornament o1"></i><i class="ornament o2"></i><i class="ornament o3"></i><i class="ornament o4"></i><i class="ornament o5"></i>
+          <span class="tree-gift gift-a"></span><span class="tree-gift gift-b"></span>
+        </div>
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> A SEASON OF LOVE & GRATITUDE <span></span></p>
+          <h1>Merry<br><em>Christmas</em></h1>
+          <p class="hero-subtitle">A little gift of love and gratitude</p>
+          <div class="main-card">
+            <div class="card-corner corner-tl">✧</div><div class="card-corner corner-tr">✧</div>
+            <p class="card-kicker">SEASON’S GREETINGS</p>
+            <p class="card-message">“Với tất cả lòng biết ơn và yêu thương, chúng con xin gửi đến quý Thầy những lời chúc Giáng Sinh chân thành nhất.”</p>
+            <div class="card-rule"><span>✦</span></div>
+            <p class="card-sign">FROM NGHĨA 3 CLASS WITH LOVE</p>
+            <div class="card-corner corner-bl">✧</div><div class="card-corner corner-br">✧</div>
+          </div>
+        </div>
+      </div>
+
+      <section class="recipient-panel">
+        <p class="eyebrow">A PERSONAL CHRISTMAS SURPRISE</p>
+        <h2>Thiệp Giáng Sinh này<br><em>dành tặng...</em></h2>
+        <p class="recipient-hint">Thầy tên gì ạ?</p>
+        <form id="teacherForm" class="search-form" autocomplete="off">
+          <label class="sr-only" for="teacherName">Tên Thầy</label>
+          <input id="teacherName" type="text" placeholder="Thầy là..." maxlength="80">
+          <button class="gold-button" type="submit">OPEN YOUR CHRISTMAS CARD <span>✧</span></button>
+        </form>
+        <p id="searchMessage" class="form-message" role="status" aria-live="polite"></p>
+        <div id="matchChoices" class="match-choices" aria-live="polite"></div>
+      </section>
+      <p class="closing-line">“Giáng Sinh là mùa của yêu thương, hy vọng và bình an.”</p>
+    </section>
+
+    <section id="cardView" class="view card-view" hidden>
+      <div class="card-toolbar">
+        <button id="backHome" class="text-button" type="button">← Trang chủ</button>
+        <div class="toolbar-right" style="display: flex; flex-direction: column; align-items: flex-end; gap: 8px;">
+          <button id="copyLink" class="text-button" type="button">↗ Sao chép liên kết</button>
+          <button id="replayCard" class="text-button" type="button">↻ Xem lại hiệu ứng</button>
+        </div>
+      </div>
+      <div id="invalidView" class="invalid-panel" hidden>
+        <div class="invalid-icon">✧</div><h2>Thiệp chưa được tìm thấy</h2>
+        <p>Đường dẫn này chưa có thiệp phù hợp. Hãy quay về trang chủ để chọn người nhận nhé.</p>
+        <button class="gold-button" id="invalidHome" type="button">VỀ TRANG CHỦ</button>
+      </div>
+
+      <div id="personalCard" class="personal-layout" hidden>
+        <div class="personal-heading">
+          <p class="eyebrow">A SPECIAL CHRISTMAS CARD FOR YOU</p>
+          <h2 id="teacherTitle">KÍNH GỬI THẦY</h2>
+        </div>
+        <div class="envelope-stage">
+          <div class="envelope" id="envelope">
+            <div class="envelope-back"></div>
+            <div class="letter">
+              <div class="letter-inner">
+                <p class="letter-kicker">MERRY CHRISTMAS</p>
+                <h3 id="letterName">Dear Teacher</h3>
+                <div class="letter-divider">✦ ❄ ✦</div>
+                <p id="typedGreeting" class="typed-greeting"></p>
+                <button id="showFullGreeting" class="show-full" type="button">Hiển thị toàn bộ lời chúc</button>
+                <p class="letter-signature">With love,<br><strong>NGHĨA 3 CLASS</strong></p>
+              </div>
+            </div>
+            <div class="envelope-front"></div>
+            <div class="envelope-flap"></div>
+            <div class="envelope-seal">✦</div>
+          </div>
+        </div>
+        <div class="open-controls" id="openControls">
+          <p>Đã đến lúc mở món quà Giáng Sinh của chúng con.</p>
+          <button id="openCard" class="gold-button" type="button">OPEN CARD <span>✧</span></button>
+        </div>
+        <div id="teacherPhotoWrap" class="teacher-photo-wrap" hidden>
+          <div class="photo-frame">
+            <div class="photo-inner">
+              <img id="teacherPhoto" alt="Ảnh của giáo viên" hidden>
+              <div id="photoPlaceholder" class="photo-placeholder"><span>✧</span><strong>CHRISTMAS MEMORY</strong><small>Ảnh của Thầy sẽ được bổ sung tại đây</small></div>
+            </div>
+          </div>
+          <p id="photoCaption" class="photo-caption"></p>
+        </div>
+      </div>
+      <p class="final-message">MERRY CHRISTMAS! <span>♥</span><br><small>WITH LOVE FROM NGHĨA 3</small></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">MADE WITH GRATITUDE · NGHĨA 3 CLASS</footer>
+  <audio id="christmasAudio" src="audio/christmas-music.mp3" preload="none" loop></audio>
+  <script src="js/teachers.js"></script>
+  <script src="js/animation.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
